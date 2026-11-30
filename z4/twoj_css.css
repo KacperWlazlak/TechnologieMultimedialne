@@ -12,3 +12,8 @@ body {
 .page-footer { font-size: 13px; color: #215a87; }
 .nav-avatar { width: 36px; height: 36px; border-radius: 50%; object-fit: cover; background: white; }
 pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+
+.monitor-pulse { animation: monitor-pulse 1s ease-in-out infinite; }
+@keyframes monitor-pulse { 50% { opacity: .35; } }
+@media (prefers-reduced-motion: reduce) { .monitor-pulse { animation: none; } }
+.monitor-icon { flex-shrink: 0; }

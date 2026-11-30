@@ -7,6 +7,7 @@ $pageTitle = $pageTitle ?? 'LAB 4';
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <?php if (!empty($monitorPage)): ?><noscript><meta http-equiv="refresh" content="10"></noscript><?php endif; ?>
     <title><?= htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8') ?></title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <?php if (!empty($useBootstrapTable)): ?>

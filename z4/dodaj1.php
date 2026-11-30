@@ -1,0 +1,5 @@
+<?php
+require_once __DIR__.'/monitor.php';
+$pageTitle='Dodaj usługę'; require __DIR__.'/head.php';
+?>
+<body class="app-page"><?php require __DIR__.'/header.php'; ?><main class="container"><div class="card p-4 shadow-sm"><h1 class="h3">Dodaj usługę do monitorowania</h1><form action="dodaj2.php" method="post"><input type="hidden" name="csrf" value="<?= e(monitor_token()) ?>"><label class="form-label" for="host">Host (domena lub publiczny IPv4)</label><input id="host" name="host" class="form-control mb-3" required maxlength="253" placeholder="example.com"><label class="form-label" for="port">Port TCP</label><input type="number" id="port" name="port" class="form-control mb-3" min="1" max="65535" required value="443"><p class="small text-muted">Podaj usługę, której monitorowanie jest dozwolone. Nie używaj adresów wewnętrznych ani hostów rządowych/wojskowych. Do testu błędu DNS użyj example.invalid.</p><button class="btn btn-primary">Dodaj</button> <a class="btn btn-secondary" href="index1.php">Powrót</a></form></div></main><?php require __DIR__.'/footer.php'; ?></body></html>

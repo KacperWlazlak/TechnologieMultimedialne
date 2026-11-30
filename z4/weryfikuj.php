@@ -51,5 +51,5 @@ $_SESSION = [
     'username' => $row['username']
 ];
 
-header('Location: geolokalizacja.php');
+header('Location: index1.php');
 exit;

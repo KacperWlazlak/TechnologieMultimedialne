@@ -3,7 +3,7 @@ require_once __DIR__ . '/session.php';
 
 // Jeśli użytkownik jest zalogowany, przekieruj go do aplikacji
 if (!empty($_SESSION['loggedin']) && !empty($_SESSION['user_id'])) {
-    header('Location: geolokalizacja.php');
+    header('Location: index1.php');
     exit;
 }
 ?>

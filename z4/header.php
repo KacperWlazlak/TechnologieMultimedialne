@@ -20,7 +20,7 @@ if (preg_match('/\A[a-f0-9]{32}\.(jpg|png|webp)\z/', $navFilename)
 ?>
 <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
     <div class="container-fluid">
-        <a class="navbar-brand" href="geolokalizacja.php">LAB 4</a>
+        <a class="navbar-brand" href="index1.php">LAB 4</a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
                 data-bs-target="#main_nav" aria-controls="main_nav"
                 aria-expanded="false" aria-label="Rozwiń menu">
@@ -28,6 +28,11 @@ if (preg_match('/\A[a-f0-9]{32}\.(jpg|png|webp)\z/', $navFilename)
         </button>
         <div class="collapse navbar-collapse" id="main_nav">
             <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link" href="index1.php">Monitoring</a></li>
+                <li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Usługi</a><ul class="dropdown-menu"><li><a class="dropdown-item" href="dodaj1.php">Dodaj usługę</a></li><li><a class="dropdown-item" href="kasuj1.php">Usuń usługę</a></li><li><a class="dropdown-item" href="test.php">Test fsockopen</a></li></ul></li>
+                <?php if (is_admin()): ?>
+                <li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Administrator</a><ul class="dropdown-menu"><li><a class="dropdown-item" href="admin.php">Wszystkie usługi</a></li><li><a class="dropdown-item" href="staff.php">Przypisz pracownika</a></li></ul></li>
+                <?php endif; ?>
                 <?php if (is_admin()): ?>
                 <li class="nav-item dropdown">
                     <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Serwer PHP</a>
