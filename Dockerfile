@@ -23,7 +23,7 @@ RUN mkdir -p /var/www/html/z2/uploads \
     /var/www/html/z3/uploads \
     /var/www/html/z4/uploads
 
-# Błędy PHP zapisujemy w logach serwera
+# Obsługa błędów PHP
 RUN printf "display_errors=Off\nlog_errors=On\n" \
     > /usr/local/etc/php/conf.d/errors.ini
 
@@ -31,4 +31,4 @@ RUN printf "display_errors=Off\nlog_errors=On\n" \
 EXPOSE 80
 
 # Uruchomienie Apache
-CMD ["apache2-foreground"]
+CMD ["sh", "-c", "a2dismod mpm_event mpm_worker && a2enmod mpm_prefork && exec apache2-foreground"]
