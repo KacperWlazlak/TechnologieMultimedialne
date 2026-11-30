@@ -48,9 +48,7 @@ if (preg_match('/\A[a-f0-9]{32}\.(jpg|png|webp)\z/', $navFilename)
                 </li>
                 <?php endif; ?>
                 <li class="nav-item"><a class="nav-link" href="geolokalizacja.php">Geolokalizacja IP</a></li>
-                <?php if (is_admin()): ?>
                 <li class="nav-item"><a class="nav-link" href="goscie.php">Historia wizyt</a></li>
-                <?php endif; ?>
             </ul>
             <div class="d-flex align-items-center gap-2 text-white">
                 <img class="nav-avatar" src="uploads/<?= rawurlencode($navAvatar) ?>" alt="Awatar">
